@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(grep:*)",
+      "Bash(rm:*)",
+      "Bash(mvn clean compile:*)",
+      "Bash(find:*)",
+      "Bash(mvn:*)",
+      "Bash(mv:*)",
+      "Bash(rg:*)",
+      "Bash(../OminAgent/mvn clean compile:*)",
+      "Bash(../OminAgent/./mvn clean compile)",
+      "Bash(npm run lint:*)",
+      "Bash(ls:*)",
+      "Bash(sh -c:*)",
+      "Bash(mkdir:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm install:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(/Users/xhy/course/OminAgent/OminAgent/mvn -f /Users/xhy/course/OminAgent/OminAgent/pom.xml clean compile)",
+      "Bash(curl:*)",
+      "Bash(docker exec:*)",
+      "Bash(docker start:*)",
+      "Bash(/Users/xhy/course/OminAgent/OminAgent/mvn clean compile)",
+      "Bash(/Users/xhy/course/OminAgent/OminAgent/mvnw -f /Users/xhy/course/OminAgent/OminAgent/pom.xml clean compile)"
+    ],
+    "deny": []
+  }
+}
